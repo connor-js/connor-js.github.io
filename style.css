@@ -40,7 +40,8 @@ html{scroll-behavior:smooth}
 .icon{width:1em;height:1em;fill:currentColor;vertical-align:-.125em}
 .icon-dl{width:1em;height:1em;fill:currentColor;vertical-align:-.125em}
 span.title{color:#212529}
-#projects li.list-inline-item{display:block}
+.profile-name{font-size:clamp(1.25rem,1.75vw,1.75rem)}
+#software li.list-inline-item{display:block}
 @media (max-width:575.98px){
   #about{padding-top:4.5rem}
   .resume .col-md-3{margin-bottom:12px}
