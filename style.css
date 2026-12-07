@@ -89,3 +89,65 @@ span.title{color:#212529}
 @media (max-width:767.98px){
   #about .col-md-8{margin-top:1.75rem}
 }
+
+/* ---- design pass: one accent colour, one type system, calmer resume ---- */
+:root{--accent:#0089a7;--link:#00758f;--link-hover:#004f61;--ink:#212529;--muted:#6c757d;--body:#495057}
+
+/* one accent: links, toggles and the resume button all use the banner teal */
+a,.abs-btn{color:var(--link)}
+a:hover,.abs-btn:hover{color:var(--link-hover)}
+.btn-outline-info{color:var(--link);border-color:var(--accent)}
+.btn-outline-info:hover,.btn-outline-info:focus{color:#fff;background:var(--accent);border-color:var(--accent);box-shadow:none}
+a.title{color:var(--link)}
+
+/* navbar: readable inactive links */
+.navbar-dark .navbar-nav .nav-link{color:rgba(255,255,255,.72)}
+.navbar-dark .navbar-nav .nav-link:hover{color:#fff}
+
+/* section headings: one style everywhere */
+#about h1,#publications h1,#research h1,#software h1{font-size:1.75rem;font-weight:600;letter-spacing:-.01em;color:var(--ink)}
+
+/* resume category labels: small caps-style kicker with the teal rule */
+.resume-heading{font-size:.95rem;font-weight:600;letter-spacing:.12em;color:var(--ink);border-bottom-width:2px;padding-bottom:3px}
+.resume>.row{padding-top:4px}
+
+/* resume entries: one bold line, then quiet supporting lines */
+.strike-through{margin-top:10px}
+h4.strike-through{font-size:1.2rem}
+h4 span:first-child{color:var(--ink);font-weight:600}
+.strike-through span+span{font-size:12.5px;letter-spacing:.06em;color:var(--muted);margin-top:-8px}
+.location{font-weight:400;color:var(--muted);font-size:.95rem;margin-top:4px}
+.position,.area{font-weight:500;font-style:italic;color:var(--ink);margin-bottom:6px}
+.summary{font-family:"Lora","Times New Roman",serif;color:var(--body);line-height:1.65}
+.resume-right-row{padding-bottom:26px}
+
+/* skills: plain labels, no bold+italic+underline stack */
+.skill-category{font-weight:600;color:var(--ink)}
+.skill-subcategory{font-style:normal;text-decoration:none;font-weight:500;color:var(--muted);margin-right:6px}
+.resume .list-inline{color:var(--body);margin-bottom:.9rem}
+.resume dl.container{padding-left:0;color:var(--body)}
+.resume dl .row{margin-left:0}
+.resume dd{margin-bottom:.2rem}
+
+/* lists flush with their headings, readable line length */
+#software>div>.row{margin:0}
+#software ul,.research-list{padding-left:0;list-style:none}
+#software li.list-inline-item,.research-list li{margin-bottom:1.15rem}
+.section-lede,.description,.p-journal,.authors,.abstract{max-width:52rem}
+.section-lede{margin-bottom:1rem}
+.description{margin:.15rem 0 0;line-height:1.6}
+#software .title,.research-list .title{font-weight:600}
+.pubs li,ol>li{margin-bottom:.6rem}
+
+/* footer: white icons instead of grey */
+footer>div>ul>li>a{color:rgba(255,255,255,.75)!important}
+footer>div>ul>li>a:hover{color:#fff!important}
+footer .social-links{font-size:26px}
+
+@media (max-width:575.98px){
+  .strike-through{margin-top:2px}
+  .resume .col-md-3{margin-bottom:16px}
+  .resume-heading{display:inline-block;line-height:1.6}
+  .strike-through span+span{margin:4px 0 0}
+  h4.strike-through{font-size:1.15rem;line-height:1.3}
+}
