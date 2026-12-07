@@ -160,27 +160,12 @@
     <div class="col-sm-12 col-md-10">
       <h1>Current Research</h1>
       <section>
-        <p class="section-lede">Three connected studies on telling AI-generated text from human writing without wrongly flagging real people.</p>
-        <ol class="mt-2">
-          <li>
-            <span class="title">Do LLM watermarks survive paraphrasing, and are they fair to students?</span>
-            <p class="p-journal"><span class="journal">In progress</span>, <span class="year">2026</span></p>
-            <p>[<span class="abs-btn" role="button" tabindex="0">abstract</span>]</p>
-            <p class="abstract" hidden>Eighteen watermarking methods, including SynthID, KGW and Unigram, on three open-source LLMs (33 setups), tested against 16 rewriting attacks on 11,192 AI essays and 5,500 real student essays. A single pass through a free paraphrasing model dropped detection from 92% to 6%, while the rewritten essays still passed quality checks. Longer essays kept more of the watermark, partly AI-written essays mostly went undetected, and 28 of 33 setups flagged English learners at the same rate as other students.</p>
-          </li>
-          <li>
-            <span class="title">Which style measures separate human and AI writing?</span>
-            <p class="p-journal"><span class="journal">In progress</span>, <span class="year">2026</span></p>
-            <p>[<span class="abs-btn" role="button" tabindex="0">abstract</span>]</p>
-            <p class="abstract" hidden>178 style measures computed on 151,253 texts across 14 kinds of writing, comparing human writing from before ChatGPT with ten current models from Anthropic, OpenAI, Google and open-source labs. How evenly predictable a text's words are separated human from AI writing in every kind tested (78–95%) and replicated on held-out data. Published detectors lost accuracy on newer commercial models, and scoring texts in batches of 50 estimated a collection's share of AI text to within about two points.</p>
-          </li>
-          <li>
-            <span class="title">Explainable AI-text detectors: variety over volume</span>
-            <p class="p-journal"><span class="journal">In progress</span>, <span class="year">2026</span></p>
-            <p>[<span class="abs-btn" role="button" tabindex="0">abstract</span>]</p>
-            <p class="abstract" hidden>Detectors trained on style measures catch 97% of text from AI models they never saw and 94% from unseen AI companies, while flagging about 1 in 100 human texts. With the same 600 training texts, drawing them from 20 kinds of writing instead of one cut false flags from 72 to 7 per 100. A lightweight version runs on an ordinary laptop CPU and still catches 94% of text from unseen models.</p>
-          </li>
-        </ol>
+        <p class="section-lede">Ongoing work on detecting AI-generated text accurately and fairly, without wrongly flagging real people. These threads overlap and are still being written up.</p>
+        <ul class="research-list">
+          <li><span class="title">Watermark robustness and fairness</span><p class="description">Testing whether LLM watermarks survive paraphrasing and other rewriting, and whether they treat English learners fairly.</p></li>
+          <li><span class="title">Style measures for human vs. AI writing</span><p class="description">Finding which of 178 style features reliably separate human and AI writing across many kinds of text and current models.</p></li>
+          <li><span class="title">Explainable, lightweight detectors</span><p class="description">Building detectors from interpretable features that generalize to unseen AI models and run on an ordinary laptop.</p></li>
+        </ul>
       </section>
     </div>
   </div>
@@ -191,12 +176,12 @@
       <h1>Software</h1>
       <div class="row">
         <ul>
-          <li class="list-inline-item"><a href="https://github.com/connor-js/genai-academic-writing-style-metrics" target="_blank" rel="noopener noreferrer" class="title">genai-style-metrics</a><p class="description">a Python and R pipeline that collects 31,624 abstracts from the Crossref API, computes ten style metrics with spaCy and TextBlob, and tests for change after 2022.</p></li>
-          <li class="list-inline-item"><a href="https://github.com/connor-js/Reddit-News-Analyzer" target="_blank" rel="noopener noreferrer" class="title">Reddit News Analyzer</a><p class="description">a PyTorch LSTM sentiment classifier trained on about 9,000 Reddit comments labeled with GPT-4o-mini, used to score the comment section of the day's top news post.</p></li>
-          <li class="list-inline-item"><a href="https://github.com/connor-js/project-vision" target="_blank" rel="noopener noreferrer" class="title">Project VISION</a><p class="description">a hackathon game that pairs GPT-4o vision with MediaPipe eye tracking and blink detection: players survive AI-narrated scenarios by drawing tools, hands-free.</p></li>
-          <li class="list-inline-item"><a href="https://connor-js.github.io/chess-reflex-trainer/" target="_blank" rel="noopener noreferrer" class="title">Chess Reflex Trainer</a> [<a href="https://github.com/connor-js/chess-reflex-trainer" target="_blank" rel="noopener noreferrer">source code</a>]<p class="description">a single-file web app with rated puzzles from the Lichess database, 23 drills, a reflex timer and per-theme progress tracking.</p></li>
-          <li class="list-inline-item"><a href="https://connor-js.github.io/hsk3-study/" target="_blank" rel="noopener noreferrer" class="title">HSK 3 Study</a> [<a href="https://github.com/connor-js/hsk3-study" target="_blank" rel="noopener noreferrer">source code</a>]<p class="description">a browser-based Mandarin course up to HSK 3, with daily lessons, sentence building, audio and spaced review.</p></li>
-          <li class="list-inline-item"><a href="https://github.com/connor-js/obsidian-life-system" target="_blank" rel="noopener noreferrer" class="title">Obsidian Life System</a><p class="description">an Obsidian vault template that connects long-term goals to quarterly, weekly and daily plans, with JavaScript automation and a live Dataview dashboard.</p></li>
+          <li class="list-inline-item"><span class="title">genai-style-metrics</span> [<a href="https://github.com/connor-js/genai-academic-writing-style-metrics" target="_blank" rel="noopener noreferrer">source code</a>]<p class="description">a Python and R pipeline that collects 31,624 abstracts from the Crossref API, computes ten style metrics with spaCy and TextBlob, and tests for change after 2022.</p></li>
+          <li class="list-inline-item"><span class="title">Reddit News Analyzer</span> [<a href="https://github.com/connor-js/Reddit-News-Analyzer" target="_blank" rel="noopener noreferrer">source code</a>]<p class="description">a PyTorch LSTM sentiment classifier trained on about 9,000 Reddit comments labeled with GPT-4o-mini, used to score the comment section of the day's top news post.</p></li>
+          <li class="list-inline-item"><span class="title">Project VISION</span> [<a href="https://github.com/connor-js/project-vision" target="_blank" rel="noopener noreferrer">source code</a>]<p class="description">hands-free computer control built at a hackathon: move your head to move the mouse, wink to click, and speak to type, using MediaPipe face tracking and speech recognition.</p></li>
+          <li class="list-inline-item"><span class="title">Chess Reflex Trainer</span> [<a href="https://github.com/connor-js/chess-reflex-trainer" target="_blank" rel="noopener noreferrer">source code</a>]<p class="description">a single-file web app with rated puzzles from the Lichess database, 23 drills, a reflex timer and per-theme progress tracking.</p></li>
+          <li class="list-inline-item"><span class="title">HSK 3 Study</span> [<a href="https://github.com/connor-js/hsk3-study" target="_blank" rel="noopener noreferrer">source code</a>]<p class="description">a browser-based Mandarin course up to HSK 3, with daily lessons, sentence building, audio and spaced review.</p></li>
+          <li class="list-inline-item"><span class="title">Obsidian Life System</span> [<a href="https://github.com/connor-js/obsidian-life-system" target="_blank" rel="noopener noreferrer">source code</a>]<p class="description">an Obsidian vault template that connects long-term goals to quarterly, weekly and daily plans, with JavaScript automation and a live Dataview dashboard.</p></li>
         </ul>
       </div>
     </div>

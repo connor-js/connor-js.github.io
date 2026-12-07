@@ -45,7 +45,7 @@ span.title{color:#212529}
 /* ---- refinements ---- */
 /* about band: breathing room under the fixed navbar, calmer paragraph rhythm */
 #about{padding-top:6.5rem;padding-bottom:3.5rem;margin-bottom:0}
-#about h1{margin-bottom:1rem}
+#about h1{font-size:1.85rem;font-weight:500;margin-bottom:.9rem}
 #about .lead{font-size:1.15rem;line-height:1.75;color:#343a40;margin-bottom:1.1rem}
 #about .lead:last-child{margin-bottom:0}
 
@@ -69,12 +69,13 @@ span.title{color:#212529}
 /* section rhythm: consistent space between Publications, Research, Software */
 #publications,#research,#software{margin-top:2.5rem}
 #software{margin-bottom:3.5rem}
-#publications h1,#research h1,#software h1{margin-bottom:.6rem}
+#publications h1,#research h1,#software h1{font-size:1.85rem;font-weight:500;margin-bottom:.6rem}
 .pubs li,ol>li{margin-bottom:1.1rem}
-.section-lede{color:#495057;margin-bottom:.25rem}
+.section-lede{color:#495057;margin-bottom:.6rem}
 .abstract{margin:.15rem 0 .5rem;padding:.7rem 1rem;background:#f6f8f9;border-left:3px solid #0089a7;color:#343a40;font-size:.95rem;line-height:1.65}
 .description{color:#495057;margin-bottom:.9rem}
 #software ul{padding-left:1.6rem;margin-bottom:0}
+.research-list{list-style:none;padding-left:10px;margin-bottom:0}
 
 @media (max-width:575.98px){
   #about{padding-top:5rem}
