@@ -2,17 +2,17 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <title>Connor Silbiger</title>
-<meta name="description" content="Connor Silbiger: lab researcher at UMBC working on detecting AI-generated text and measuring how LLMs are changing writing.">
+<meta name="description" content="Connor Silbiger: computer science researcher at UMBC working across machine learning, NLP and data science.">
 <meta property="og:title" content="Connor Silbiger">
-<meta property="og:description" content="Lab researcher at UMBC: AI-text detection, LLM watermarking, stylometry.">
-<meta property="og:image" content="assets/headshot.jpg">
+<meta property="og:description" content="Computer science researcher at UMBC: machine learning, NLP and data science.">
+<meta property="og:image" content="https://connor-js.github.io/assets/headshot.jpg">
 <meta property="og:type" content="website">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400&family=Open+Sans:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lora:400,700,400italic,700italic">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -21,199 +21,194 @@
     <symbol id="i-gh" viewBox="0 0 24 24"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57L9 21.07c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6.02 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .31.2.69.82.57A12 12 0 0 0 12 .3"/></symbol>
     <symbol id="i-li" viewBox="0 0 24 24"><rect x="1.5" y="8.2" width="4.6" height="14.3"/><circle cx="3.8" cy="3.6" r="2.6"/><path d="M9.2 8.2h4.4v2h.06c.62-1.16 2.12-2.38 4.36-2.38 4.66 0 5.52 3.07 5.52 7.06v8.6h-4.6v-7.62c0-1.82-.03-4.16-2.53-4.16-2.54 0-2.93 1.98-2.93 4.03v7.75H9.2z"/></symbol>
     <symbol id="i-orcid" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 0a12 12 0 1 1 0 24 12 12 0 0 1 0-24zM7.4 5.1a1.15 1.15 0 1 0 0 2.3 1.15 1.15 0 0 0 0-2.3zM6.5 8.6v9.3h1.8V8.6zm3.7 0v9.3h3.4c3.1 0 4.9-2.1 4.9-4.65S16.7 8.6 13.6 8.6zm1.8 1.6h1.5c2.1 0 3.1 1.4 3.1 3.05s-1 3.05-3.1 3.05H12z"/></symbol>
+    <symbol id="i-dl" viewBox="0 0 512 512"><path d="M216 0h80c13.3 0 24 10.7 24 24v168h87.7c17.8 0 26.7 21.5 14.1 34.1L269.7 378.3c-7.5 7.5-19.8 7.5-27.3 0L90.1 226.1c-12.6-12.6-3.7-34.1 14.1-34.1H192V24c0-13.3 10.7-24 24-24zm296 376v112c0 13.3-10.7 24-24 24H24c-13.3 0-24-10.7-24-24V376c0-13.3 10.7-24 24-24h146.7l49 49c20.1 20.1 52.5 20.1 72.6 0l49-49H488c13.3 0 24 10.7 24 24zm-124 88c0-11-9-20-20-20s-20 9-20 20 9 20 20 20 20-9 20-20zm64 0c0-11-9-20-20-20s-20 9-20 20 9 20 20 20 20-9 20-20z"/></symbol>
   </defs>
 </svg>
 
-<nav class="navbar" id="navbar">
-  <div class="nav-inner">
-    <a class="brand" href="#about" data-scroll>Connor Silbiger</a>
-    <button class="nav-toggle" aria-controls="nav-links" aria-expanded="false" aria-label="Toggle navigation">
-      <span></span><span></span><span></span>
-    </button>
-    <ul class="nav-links" id="nav-links">
-      <li><a class="nav-link active" href="#about" data-scroll>About</a></li>
-      <li><a class="nav-link" href="#resume" data-scroll>Resume</a></li>
-      <li><a class="nav-link" href="#publications" data-scroll>Publications</a></li>
-      <li><a class="nav-link" href="#research" data-scroll>Research</a></li>
-      <li><a class="nav-link" href="#projects" data-scroll>Projects</a></li>
+<nav class="navbar navbar-expand-sm navbar-dark fixed-top" style="background-color:#0089A7">
+  <a class="navbar-brand" href="#about">Connor Silbiger</a>
+  <button class="navbar-toggler" type="button" aria-controls="responsive-navbar-nav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+  <div class="navbar-collapse collapse" id="responsive-navbar-nav">
+    <ul class="navbar-nav mr-auto">
+      <li class="nav-item active"><a class="nav-link" href="#about">About</a></li>
+      <li class="nav-item"><a class="nav-link" href="#resume">Resume</a></li>
+      <li class="nav-item"><a class="nav-link" href="#publications">Publications</a></li>
+      <li class="nav-item"><a class="nav-link" href="#research">Research</a></li>
+      <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
     </ul>
   </div>
 </nav>
 
-<!-- ============ ABOUT ============ -->
-<section id="about" class="about">
-  <div class="container row">
-    <div class="col-4 profile">
-      <img class="portrait" src="assets/headshot.jpg" alt="Connor Silbiger" width="200" height="200">
-      <h3 class="name">Connor Silbiger</h3>
-      <h4 class="role">Lab Researcher @ UMBC</h4>
-      <ul class="social-links">
-        <li><a href="https://github.com/connor-js" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-gh"/></svg></a></li>
-        <li><a href="https://www.linkedin.com/in/connor-silbiger" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-li"/></svg></a></li>
-        <li><a href="https://orcid.org/0009-0002-8088-4338" target="_blank" rel="noopener noreferrer" title="ORCID" aria-label="ORCID">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-orcid"/></svg></a></li>
-      </ul>
-    </div>
-    <div class="col-8 bio">
-      <h1>About</h1>
-      <p>I'm a researcher at <a href="https://umbc.edu" target="_blank" rel="noopener noreferrer">UMBC</a> working on a question that sounds simple and isn't: can you tell when a piece of writing came from an AI? I finished my B.S. in Computer Science there and started the M.S. program in fall 2026. When I'm not in the lab I build small tools I actually use, like a chess trainer and a Mandarin study app.</p>
-      <p>My research is in natural language processing, mostly AI-text detection and how large language models are changing the way people write. I prefer methods you can explain and run cheaply, such as readability scores and word predictability, over black-box classifiers. I also care whether detectors are fair to the people they judge, especially students and English learners who get flagged for writing they did themselves.</p>
-      <p>I've been at UMBC since 2022. Since spring 2024 I've done research with Don Engel, which led to a first-author poster at <a href="https://doi.org/10.1145/3770761.3777336" target="_blank" rel="noopener noreferrer">ACM SIGCSE TS 2026</a>. That summer I also interned at Catobyte, building a pipeline that turned Reddit stories into narrated, subtitled YouTube videos.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ============ RESUME / TIMELINE ============ -->
-<section id="resume" class="resume">
-  <div class="container">
-    <div class="buttons">
-      <a class="btn-outline" href="assets/Connor_Silbiger_Resume.pdf" target="_blank" rel="noopener">Resume
-        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M7 1h2v7.2l2.6-2.6 1.4 1.4L8 12 3 7l1.4-1.4L7 8.2zM2 13h12v2H2z"/></svg></a>
-    </div>
-
-    <div class="row resume-block">
-      <div class="col-3"><h3><span class="resume-heading">Work</span></h3></div>
-      <div class="col-9">
-        <div class="resume-right-row">
-          <h4 class="strike-through"><span>UMBC</span><span>Spring 2024 - Present</span></h4>
-          <div class="location">Baltimore, MD</div>
-          <div class="position">Lab Researcher</div>
-          <div class="summary">Research on detecting AI-generated text: a style-metric study of 31,624 academic abstracts (published at SIGCSE TS 2026), stress tests of LLM watermarks against paraphrasing, and lightweight, explainable AI-text detectors.</div>
-        </div>
-        <div class="resume-right-row">
-          <h4 class="strike-through"><span>Catobyte</span><span>Summer 2024</span></h4>
-          <div class="position">YouTube Video Automation Engineer (Intern)</div>
-          <div class="summary">Built a Python pipeline that scraped 1,000+ Reddit stories, adapted them into scripts with the OpenAI API, voiced them with ElevenLabs, and generated the subtitles, visuals and audio automatically. It tripled output and cut processing time in half.</div>
-        </div>
-      </div>
-    </div>
-
-    <div class="row resume-block">
-      <div class="col-3"><h3><span class="resume-heading">Education</span></h3></div>
-      <div class="col-9">
-        <div class="resume-right-row">
-          <h4 class="strike-through"><span>University of Maryland, Baltimore County</span><span>Fall 2026 - Present</span></h4>
-          <div class="location">Baltimore, MD</div>
-          <div class="position">M.S. in Computer Science</div>
-          <div class="summary">Coursework in machine learning and neurosymbolic AI.</div>
-        </div>
-        <div class="resume-right-row">
-          <h4 class="strike-through"><span>University of Maryland, Baltimore County</span><span>Fall 2022 - Spring 2026</span></h4>
-          <div class="location">Baltimore, MD</div>
-          <div class="position">B.S. in Computer Science</div>
-          <div class="summary">3.84 upper-level GPA. Coursework in algorithms, data structures, software engineering, AI, data science and statistics.</div>
-        </div>
-      </div>
-    </div>
-
-    <div class="row resume-block">
-      <div class="col-3"><h3><span class="resume-heading">Skills</span></h3></div>
-      <div class="col-9">
-        <div class="resume-right-row skills">
-          <div class="skill-category">Machine Learning &amp; NLP</div>
-          <p>PyTorch, Transformers, scikit-learn, CUDA, LLMs, spaCy, NLTK, TextBlob</p>
-          <div class="skill-category">Data Science &amp; Statistics</div>
-          <p>pandas, NumPy, ggplot2, hypothesis testing, effect sizes, data visualization</p>
-          <div class="skill-category">Software Development</div>
-          <p><span class="skill-subcategory">Languages:</span> Python, R, SQL, C++, MATLAB</p>
-          <p><span class="skill-subcategory">Tools:</span> Git, SQLite, MySQL, Flask, LaTeX, R Markdown</p>
+<!-- ABOUT -->
+<div id="about" class="jumbotron jumbotron-fluid">
+  <div class="container-fluid">
+    <div class="justify-content-md-center row">
+      <div class="mt-3 col-sm-12 col-md-10">
+        <div class="row">
+          <div class="col-md-4 col-12">
+            <div style="display:block">
+              <img class="portrait" src="assets/headshot.jpg" alt="Connor Silbiger">
+              <h3 class="text-center">Connor Silbiger</h3>
+              <h4 class="text-center">Lab Researcher @ UMBC</h4>
+              <ul class="social-links text-center">
+                <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/connor-js" title="GitHub"><svg class="icon" aria-hidden="true"><use href="#i-gh"/></svg></a></li>
+                <li><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/connor-silbiger" title="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#i-li"/></svg></a></li>
+                <li><a target="_blank" rel="noopener noreferrer" href="https://orcid.org/0009-0002-8088-4338" title="ORCID"><svg class="icon" aria-hidden="true"><use href="#i-orcid"/></svg></a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-8 col-12">
+            <h1>About</h1>
+            <p class="lead">I'm a computer science researcher at <a href="https://umbc.edu" target="_blank" rel="noopener noreferrer">UMBC</a>, where I earned my B.S. and am now pursuing an M.S. My work sits where machine learning, natural language processing and data science meet, and I care as much about measuring things carefully as about building the model.</p>
+            <p class="lead">My research looks at how large language models are changing human writing and how reliably that change can be detected. In practice that means building data pipelines over hundreds of thousands of documents, running long GPU experiments on open-source LLMs, and backing every claim with sound statistics. The first project became a first-author paper at <a href="https://doi.org/10.1145/3770761.3777336" target="_blank" rel="noopener noreferrer">ACM SIGCSE TS 2026</a>, written with Don Engel.</p>
+            <p class="lead">I like the engineering side just as much. I've built full-stack web apps, automated a video production pipeline during an internship at Catobyte that tripled its output, and made small apps I use every day. I'm happiest on problems that need both research thinking and solid software.</p>
+          </div>
         </div>
       </div>
     </div>
   </div>
-</section>
+</div>
 
-<!-- ============ PUBLICATIONS ============ -->
-<section id="publications" class="list-section">
-  <div class="container">
-    <h2>Publications</h2>
-    <a class="scholar" href="https://orcid.org/0009-0002-8088-4338" target="_blank" rel="noopener noreferrer">ORCID</a>
-    <ol class="pubs">
-      <li>
-        <a class="title" href="https://doi.org/10.1145/3770761.3777336" target="_blank" rel="noopener noreferrer">Measuring Generative AI's Presence in Academic Writing: A Pilot Study on Corpus-Scale Style-Metric Analysis</a>
-        <p class="authors"><span class="author-self">Connor Silbiger</span>, Don Engel</p>
-        <p class="p-journal"><span class="journal">Proceedings of the 57th ACM Technical Symposium on Computer Science Education V.2 (SIGCSE TS 2026)</span>, 2026 · Poster</p>
-        <p class="links">[<button class="abs-btn" aria-expanded="false">abstract</button>] [<a href="https://github.com/connor-js/genai-academic-writing-style-metrics/blob/main/published_poster/poster.pdf" target="_blank" rel="noopener noreferrer">poster</a>] [<a href="https://github.com/connor-js/genai-academic-writing-style-metrics" target="_blank" rel="noopener noreferrer">code</a>]</p>
-        <p class="abstract" hidden>AI detectors that look for probabilistic signals, like the likelihood of particular word sequences, can be beaten by repeated paraphrasing and are expensive to run at scale. We propose tracking the distribution of established style metrics instead (Flesch-Kincaid Reading Ease, passive-voice ratio and others). A pilot study of 31,624 public abstracts from 2004 to 2024 finds distinct trends that line up with the arrival of LLMs, which suggests these metrics are a lightweight, explainable way to detect systemic AI use across large bodies of academic writing.</p>
-      </li>
-    </ol>
+<div class="container-fluid">
+  <!-- RESUME -->
+  <div id="resume" class="justify-content-md-center row">
+    <div class="col-sm-12 col-md-10">
+      <a href="assets/Connor_Silbiger_Resume.pdf" target="_blank" rel="noopener" class="my-2 mr-2 btn btn-outline-info">Resume <svg class="icon-dl" aria-hidden="true"><use href="#i-dl"/></svg></a>
+      <section class="resume">
+        <div class="row">
+          <div class="col-md-3 col-12"><span class="resume-heading">Work</span></div>
+          <div class="col-md-9 col-12">
+            <div class="resume-right-row row"><div class="col-12">
+              <h4 class="strike-through"><span>UMBC</span> <span class="date">SPRING 2024 - PRESENT</span></h4>
+              <div class="location">Baltimore, MD</div>
+              <div class="position">Lab Researcher</div>
+              <div class="summary">Machine learning and NLP research on large language models: large-scale text analysis, LLM watermark robustness, and lightweight, explainable detectors for AI-generated text. First-author publication at ACM SIGCSE TS 2026.</div>
+            </div></div>
+            <div class="resume-right-row row"><div class="col-12">
+              <h4 class="strike-through"><span>Catobyte</span> <span class="date">SUMMER 2024</span></h4>
+              <div class="position">YouTube Video Automation Engineer (Intern)</div>
+              <div class="summary">Automated a video production pipeline end to end: scraping 1,000+ stories, adapting scripts with the OpenAI API, ElevenLabs text-to-speech, and generated subtitles, visuals and audio. Output tripled and processing time fell by half.</div>
+            </div></div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-md-3 col-12"><span class="resume-heading">Education</span></div>
+          <div class="col-md-9 col-12">
+            <div class="resume-right-row row"><div class="col-12">
+              <h4 class="strike-through"><span>University of Maryland, Baltimore County</span> <span class="date">FALL 2026 - PRESENT</span></h4>
+              <div class="location">Baltimore, MD</div>
+              <div class="area">M.S. in Computer Science</div>
+              <div class="summary">Graduate coursework in machine learning and neurosymbolic AI.</div>
+            </div></div>
+            <div class="resume-right-row row"><div class="col-12">
+              <h4 class="strike-through"><span>University of Maryland, Baltimore County</span> <span class="date">FALL 2022 - SPRING 2026</span></h4>
+              <div class="location">Baltimore, MD</div>
+              <div class="area">B.S. in Computer Science</div>
+              <div class="summary">3.84 upper-level GPA. Coursework in algorithms, data structures, software engineering, artificial intelligence, data science, databases and statistics.</div>
+            </div></div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-md-3 col-12"><span class="resume-heading">Skills</span></div>
+          <div class="col-md-9 col-12">
+            <div class="row"><div class="col-12">
+              <span class="skill-category">Machine Learning &amp; AI</span>
+              <ul class="list-inline"><span>PyTorch, Transformers, scikit-learn, CUDA, large language models, NLP (spaCy, NLTK, TextBlob)</span></ul>
+            </div></div>
+            <div class="row"><div class="col-12">
+              <span class="skill-category">Data Science &amp; Statistics</span>
+              <ul class="list-inline"><span>pandas, NumPy, R, ggplot2, hypothesis testing, effect sizes, time series, data visualization</span></ul>
+            </div></div>
+            <div class="row"><div class="col-12">
+              <span class="skill-category">Software Development</span>
+              <dl class="container">
+                <div class="row"><dt class="col-xs-3 skill-subcategory">Languages:</dt><dd class="col-xs-9">Python, R, SQL, C++, MATLAB, JavaScript</dd></div>
+                <div class="row"><dt class="col-xs-3 skill-subcategory">Web:</dt><dd class="col-xs-9">Flask, React, HTML/CSS</dd></div>
+                <div class="row"><dt class="col-xs-3 skill-subcategory">Data:</dt><dd class="col-xs-9">SQLite, MySQL</dd></div>
+                <div class="row"><dt class="col-xs-3 skill-subcategory">Tools:</dt><dd class="col-xs-9">Git, LaTeX, R Markdown, Jupyter</dd></div>
+              </dl>
+            </div></div>
+          </div>
+        </div>
+      </section>
+    </div>
   </div>
-</section>
 
-<!-- ============ CURRENT RESEARCH ============ -->
-<section id="research" class="list-section">
-  <div class="container">
-    <h2>Current Research</h2>
-    <p class="section-lede">Three connected studies asking whether AI writing can be told apart from human writing without wrongly accusing real people.</p>
-    <ol class="pubs">
-      <li>
-        <span class="title">Do LLM watermarks survive paraphrasing, and are they fair to students?</span>
-        <p class="p-journal"><span class="journal">In progress</span> · UMBC</p>
-        <p class="summary-line">18 watermarking methods on three open models, tested against 16 rewriting attacks on 11,192 AI essays and 5,500 real student essays. One pass through a free paraphrasing model dropped detection from 92% to 6%.</p>
-        <p class="links">[<button class="abs-btn" aria-expanded="false">details</button>]</p>
-        <p class="abstract" hidden>Watermarks are often proposed as the answer to AI-written schoolwork. I generated watermarked essays with Qwen2.5, Phi-3.5 and Granite 3.1 (33 model and method setups, including SynthID, KGW and Unigram), then rewrote them with word swaps, back-translation, four paraphrasing LLMs and DIPPER. Every setup broke under paraphrasing, and the rewritten essays still passed quality checks. Partly AI-written essays mostly went undetected, longer essays kept more of the watermark, and 28 of 33 setups flagged English learners at the same rate as other students. The other five did not.</p>
-      </li>
-      <li>
-        <span class="title">Which style measures separate human and AI writing?</span>
-        <p class="p-journal"><span class="journal">In progress</span> · UMBC</p>
-        <p class="summary-line">178 style measures on 151,253 texts across 14 kinds of writing and 10 current models. How evenly predictable a text's words are separates human from AI writing in every genre tested (78–95%).</p>
-        <p class="links">[<button class="abs-btn" aria-expanded="false">details</button>]</p>
-        <p class="abstract" hidden>I paired human writing from before ChatGPT with responses from models such as Claude, GPT, Gemini, Qwen and Mistral, and scored reading level, grammar, vocabulary and word predictability. People mix ordinary and surprising words, while AI stays evenly predictable, and that held up on held-out data. Published detectors lost ground on newer commercial models; one older detector fell below chance. Scoring 50 texts at a time worked better than scoring one, and estimated a collection's share of AI text to within about two points.</p>
-      </li>
-      <li>
-        <span class="title">Explainable AI-text detectors: variety over volume</span>
-        <p class="p-journal"><span class="journal">In progress</span> · UMBC</p>
-        <p class="summary-line">Detectors trained on those style measures catch 97% of text from AI models they never saw, while flagging about 1 in 100 human texts. A version that runs on an ordinary laptop CPU still catches 94%.</p>
-        <p class="links">[<button class="abs-btn" aria-expanded="false">details</button>]</p>
-        <p class="abstract" hidden>With the same 600 training texts, drawing them from 20 kinds of writing instead of one cut false accusations from 72 to 7 per 100 human texts. 800 varied AI samples did as well as nearly 29,000. The detector generalized to unseen AI companies better than the commercial Desklib detector, though Desklib held up better on completely unfamiliar kinds of writing. In student essays, none of the 1,188 English learners were flagged.</p>
-      </li>
-    </ol>
+  <!-- PUBLICATIONS -->
+  <div id="publications" class="justify-content-md-center row">
+    <div class="col-sm-12 col-md-10">
+      <h1>Publications</h1>
+      <section>
+        <div><a href="https://orcid.org/0009-0002-8088-4338" target="_blank" rel="noopener noreferrer">ORCID</a></div>
+        <ol class="mt-2">
+          <li>
+            <a class="title" href="https://doi.org/10.1145/3770761.3777336" target="_blank" rel="noopener noreferrer">Measuring Generative AI's Presence in Academic Writing: A Pilot Study on Corpus-Scale Style-Metric Analysis</a>
+            <p class="authors"><span><span class="author-self">Connor Silbiger</span><span>, </span></span><span>Don Engel</span></p>
+            <p class="p-journal"><span class="journal">Proceedings of the 57th ACM Technical Symposium on Computer Science Education V.2 (SIGCSE TS 2026)</span>, <span class="year">2026</span></p>
+            <p>[<span class="abs-btn" role="button" tabindex="0">abstract</span>] [<a href="https://github.com/connor-js/genai-academic-writing-style-metrics/blob/main/published_poster/poster.pdf" target="_blank" rel="noopener noreferrer">poster</a>] [<a href="https://github.com/connor-js/genai-academic-writing-style-metrics" target="_blank" rel="noopener noreferrer">code</a>]</p>
+            <p class="abstract" hidden>AI detectors that look for probabilistic signals, like the likelihood of particular word sequences, can be beaten by repeated paraphrasing and are expensive to run at scale. We propose tracking the distribution of established style metrics instead (Flesch-Kincaid Reading Ease, passive-voice ratio and others). A pilot study of 31,624 public abstracts from 2004 to 2024 finds distinct trends that line up with the arrival of LLMs, which suggests these metrics are a lightweight, explainable way to detect systemic AI use across large bodies of academic writing.</p>
+          </li>
+        </ol>
+      </section>
+    </div>
   </div>
-</section>
 
-<!-- ============ PROJECTS ============ -->
-<section id="projects" class="list-section last">
+  <!-- CURRENT RESEARCH -->
+  <div id="research" class="justify-content-md-center row">
+    <div class="col-sm-12 col-md-10">
+      <h1>Current Research</h1>
+      <section>
+        <div>Three connected studies on telling AI-generated text from human writing without wrongly flagging real people.</div>
+        <ol class="mt-2">
+          <li>
+            <span class="title">Do LLM watermarks survive paraphrasing, and are they fair to students?</span>
+            <p class="p-journal"><span class="journal">In progress</span>, <span class="year">2026</span></p>
+            <p>[<span class="abs-btn" role="button" tabindex="0">abstract</span>]</p>
+            <p class="abstract" hidden>Eighteen watermarking methods, including SynthID, KGW and Unigram, on three open-source LLMs (33 setups), tested against 16 rewriting attacks on 11,192 AI essays and 5,500 real student essays. A single pass through a free paraphrasing model dropped detection from 92% to 6%, while the rewritten essays still passed quality checks. Longer essays kept more of the watermark, partly AI-written essays mostly went undetected, and 28 of 33 setups flagged English learners at the same rate as other students.</p>
+          </li>
+          <li>
+            <span class="title">Which style measures separate human and AI writing?</span>
+            <p class="p-journal"><span class="journal">In progress</span>, <span class="year">2026</span></p>
+            <p>[<span class="abs-btn" role="button" tabindex="0">abstract</span>]</p>
+            <p class="abstract" hidden>178 style measures computed on 151,253 texts across 14 kinds of writing, comparing human writing from before ChatGPT with ten current models from Anthropic, OpenAI, Google and open-source labs. How evenly predictable a text's words are separated human from AI writing in every kind tested (78–95%) and replicated on held-out data. Published detectors lost accuracy on newer commercial models, and scoring texts in batches of 50 estimated a collection's share of AI text to within about two points.</p>
+          </li>
+          <li>
+            <span class="title">Explainable AI-text detectors: variety over volume</span>
+            <p class="p-journal"><span class="journal">In progress</span>, <span class="year">2026</span></p>
+            <p>[<span class="abs-btn" role="button" tabindex="0">abstract</span>]</p>
+            <p class="abstract" hidden>Detectors trained on style measures catch 97% of text from AI models they never saw and 94% from unseen AI companies, while flagging about 1 in 100 human texts. With the same 600 training texts, drawing them from 20 kinds of writing instead of one cut false flags from 72 to 7 per 100. A lightweight version runs on an ordinary laptop CPU and still catches 94% of text from unseen models.</p>
+          </li>
+        </ol>
+      </section>
+    </div>
+  </div>
+
+  <!-- PROJECTS -->
+  <div id="projects" class="justify-content-md-center row">
+    <div class="col-sm-12 col-md-10">
+      <h1>Projects</h1>
+      <div class="row">
+        <ul>
+          <li class="list-inline-item"><a href="https://github.com/connor-js/genai-academic-writing-style-metrics" target="_blank" rel="noopener noreferrer" class="title">genai-style-metrics</a><p class="description">a Python and R pipeline that collects 31,624 abstracts from the Crossref API, computes ten style metrics with spaCy and TextBlob, and tests for change after 2022.</p></li>
+          <li class="list-inline-item"><a href="https://github.com/connor-js/Reddit-News-Analyzer" target="_blank" rel="noopener noreferrer" class="title">Reddit News Analyzer</a><p class="description">a PyTorch LSTM sentiment classifier trained on about 9,000 Reddit comments labeled with GPT-4o-mini, used to score the comment section of the day's top news post.</p></li>
+          <li class="list-inline-item"><a href="https://github.com/connor-js/project-vision" target="_blank" rel="noopener noreferrer" class="title">Project VISION</a><p class="description">a hackathon game that pairs GPT-4o vision with MediaPipe eye tracking and blink detection: players survive AI-narrated scenarios by drawing tools, hands-free.</p></li>
+          <li class="list-inline-item"><a href="https://connor-js.github.io/chess-reflex-trainer/" target="_blank" rel="noopener noreferrer" class="title">Chess Reflex Trainer</a> [<a href="https://github.com/connor-js/chess-reflex-trainer" target="_blank" rel="noopener noreferrer">source code</a>]<p class="description">a single-file web app with rated puzzles from the Lichess database, 23 drills, a reflex timer and per-theme progress tracking.</p></li>
+          <li class="list-inline-item"><a href="https://connor-js.github.io/hsk3-study/" target="_blank" rel="noopener noreferrer" class="title">HSK 3 Study</a> [<a href="https://github.com/connor-js/hsk3-study" target="_blank" rel="noopener noreferrer">source code</a>]<p class="description">a browser-based Mandarin course up to HSK 3, with daily lessons, sentence building, audio and spaced review.</p></li>
+          <li class="list-inline-item"><a href="https://github.com/connor-js/obsidian-life-system" target="_blank" rel="noopener noreferrer" class="title">Obsidian Life System</a><p class="description">an Obsidian vault template that connects long-term goals to quarterly, weekly and daily plans, with JavaScript automation and a live Dataview dashboard.</p></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="py-5">
   <div class="container">
-    <h2>Projects</h2>
-    <ul class="softwares">
-      <li>
-        <a class="title" href="https://github.com/connor-js/genai-academic-writing-style-metrics" target="_blank" rel="noopener noreferrer">GenAI Academic Writing Style Metrics</a>
-        <p>the full pipeline behind my SIGCSE poster: pulls 31,624 abstracts from Crossref, computes ten style metrics with spaCy and TextBlob, and tests for change after 2022 in R.</p>
-      </li>
-      <li>
-        <a class="title" href="https://github.com/connor-js/Reddit-News-Analyzer" target="_blank" rel="noopener noreferrer">Reddit News Analyzer</a>
-        <p>measures the mood of r/news comment sections: about 9,000 comments labeled with GPT-4o-mini train a two-layer PyTorch LSTM that scores the day's top post.</p>
-      </li>
-      <li>
-        <a class="title" href="https://github.com/connor-js/project-vision" target="_blank" rel="noopener noreferrer">Project VISION</a>
-        <p>a hackathon game where you survive AI-narrated scenarios by drawing tools. GPT-4o recognizes the drawings, and prototypes add hands-free play with eye tracking and blink detection.</p>
-      </li>
-      <li>
-        <a class="title" href="https://connor-js.github.io/chess-reflex-trainer/" target="_blank" rel="noopener noreferrer">Chess Reflex Trainer</a> [<a href="https://github.com/connor-js/chess-reflex-trainer" target="_blank" rel="noopener noreferrer">source code</a>]
-        <p>a single-file browser app for building tactical instinct: rated Lichess puzzles by theme, 23 drills, a reflex timer and a training plan that tracks your progress.</p>
-      </li>
-      <li>
-        <a class="title" href="https://connor-js.github.io/hsk3-study/" target="_blank" rel="noopener noreferrer">HSK 3 Study</a> [<a href="https://github.com/connor-js/hsk3-study" target="_blank" rel="noopener noreferrer">source code</a>]
-        <p>a Mandarin grammar course up to HSK 3, with short daily lessons, sentence building, audio and spaced review of weak spots.</p>
-      </li>
-      <li>
-        <a class="title" href="https://github.com/connor-js/obsidian-life-system" target="_blank" rel="noopener noreferrer">Obsidian Life System</a>
-        <p>an Obsidian vault template that links long-term goals to quarterly, weekly and daily plans, with one-click note creation and a live dashboard (Dataview, Templater, QuickAdd).</p>
-      </li>
+    <ul class="social-links text-center">
+      <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/connor-js" title="GitHub"><svg class="icon" aria-hidden="true"><use href="#i-gh"/></svg></a></li>
+      <li><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/connor-silbiger" title="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#i-li"/></svg></a></li>
+      <li><a target="_blank" rel="noopener noreferrer" href="https://orcid.org/0009-0002-8088-4338" title="ORCID"><svg class="icon" aria-hidden="true"><use href="#i-orcid"/></svg></a></li>
     </ul>
-  </div>
-</section>
-
-<footer>
-  <div class="container">
-    <ul class="social-links">
-      <li><a href="https://github.com/connor-js" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-gh"/></svg></a></li>
-      <li><a href="https://www.linkedin.com/in/connor-silbiger" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-li"/></svg></a></li>
-      <li><a href="https://orcid.org/0009-0002-8088-4338" target="_blank" rel="noopener noreferrer" title="ORCID" aria-label="ORCID"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-orcid"/></svg></a></li>
-    </ul>
-    <p>© 2026 Connor Silbiger</p>
+    <p class="m-0 text-center text-white">© 2026 Connor Silbiger</p>
   </div>
 </footer>
 
