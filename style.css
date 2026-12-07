@@ -35,95 +35,77 @@ h4 span:first-child{color:#000;font-weight:700}
 .abs-btn:hover{color:#0056b3;text-decoration:underline}
 
 /* ---- additions ---- */
+:root{--accent:#0089a7;--link:#00758f;--link-hover:#004f61;--ink:#212529;--muted:#6c757d}
 html{scroll-behavior:smooth}
-.portrait{object-fit:cover}
-.icon{width:1em;height:1em;fill:currentColor;vertical-align:-.125em}
-.icon-dl{width:1em;height:1em;fill:currentColor;vertical-align:-.125em}
-span.title{color:#212529}
-#software li.list-inline-item{display:block}
+.icon,.icon-dl{width:1em;height:1em;fill:currentColor;vertical-align:-.125em}
 
-/* ---- refinements ---- */
-/* about band: breathing room under the fixed navbar, calmer paragraph rhythm */
-#about{padding-top:6.5rem;padding-bottom:3.5rem;margin-bottom:0}
-#about h1{font-size:1.85rem;font-weight:500;margin-bottom:.9rem}
-#about .lead{font-size:1.15rem;line-height:1.75;color:#343a40;margin-bottom:1.1rem}
-#about .lead:last-child{margin-bottom:0}
-
-/* profile column: photo lifted off the grey, clear name > role hierarchy */
-.profile{padding-top:.5rem}
-.portrait{border:7px solid #0089a7;box-shadow:0 2px 10px rgba(0,0,0,.12);width:210px;height:210px}
-.profile-name{font-size:1.6rem;font-weight:500;margin:1.1rem 0 .3rem;letter-spacing:-.01em}
-.profile-role{font-size:1.05rem;font-weight:400;color:#6c757d;margin-bottom:.4rem}
-.profile .social-links{margin-bottom:0}
-.profile .social-links li{margin:.4rem .55rem}
-.social-links>li>a{transition:color .15s}
-
-/* resume: less dead space between the button and the timeline */
-#resume{padding-top:2rem}
-.resume{padding-top:48px;padding-bottom:8px}
-.resume dl{margin-bottom:0}
-.resume>.row+.row{margin-top:12px}
-
-/* section rhythm: consistent space between Publications, Research, Software */
-#publications,#research,#software{margin-top:2.5rem}
-#software{margin-bottom:3.5rem}
-#publications h1,#research h1,#software h1{font-size:1.85rem;font-weight:500;margin-bottom:.6rem}
-.pubs li,ol>li{margin-bottom:1.1rem}
-.section-lede{color:#495057;margin-bottom:.6rem}
-.abstract{margin:.15rem 0 .5rem;padding:.7rem 1rem;background:#f6f8f9;border-left:3px solid #0089a7;color:#343a40;font-size:.95rem;line-height:1.65}
-.description{color:#495057;margin-bottom:.9rem}
-#software ul{padding-left:1.6rem;margin-bottom:0}
-.research-list{list-style:none;padding-left:10px;margin-bottom:0}
-
-@media (max-width:575.98px){
-  #about{padding-top:5rem}
-  .profile-name{margin-top:.9rem}
-  #about .col-md-8{margin-top:1.75rem}
-  .resume .col-md-3{margin-bottom:12px}
-  .navbar-collapse.show{display:block}
-  .strike-through{height:auto;border-top:0;margin-bottom:6px}
-  .strike-through span,.strike-through span+span{position:static;display:block;padding:0;margin:0}
-}
-@media (max-width:767.98px){
-  #about .col-md-8{margin-top:1.75rem}
-}
-
-/* ---- design pass: one accent colour, consistent headings and lists ---- */
-:root{--accent:#0089a7;--link:#00758f;--link-hover:#004f61;--ink:#212529;--muted:#6c757d;--body:#495057}
-
-/* one accent: links, toggles and the resume button all use the banner teal */
+/* one accent colour: links, toggles and the resume button all use the banner teal */
 a,.abs-btn{color:var(--link)}
 a:hover,.abs-btn:hover{color:var(--link-hover)}
 .btn-outline-info{color:var(--link);border-color:var(--accent)}
 .btn-outline-info:hover,.btn-outline-info:focus{color:#fff;background:var(--accent);border-color:var(--accent);box-shadow:none}
-a.title{color:var(--link)}
-
-/* navbar: readable inactive links */
 .navbar-dark .navbar-nav .nav-link{color:rgba(255,255,255,.72)}
 .navbar-dark .navbar-nav .nav-link:hover{color:#fff}
 
-/* section headings: one style everywhere */
-#about h1,#publications h1,#research h1,#software h1{font-size:1.75rem;font-weight:600;letter-spacing:-.01em;color:var(--ink)}
+/* about band */
+#about{padding-top:6.5rem;padding-bottom:3.75rem;margin-bottom:0}
+.about-heading{margin:0 0 1.25rem;line-height:1}
+#about .lead{font-size:1.15rem;line-height:1.75;color:#343a40;margin-bottom:1.1rem}
+#about .lead:last-child{margin-bottom:0}
 
-/* lists flush with their headings, readable line length */
-#software>div>.row{margin:0}
-#software ul,.research-list{padding-left:0;list-style:none}
-#software li.list-inline-item,.research-list li{margin-bottom:1.15rem}
-.section-lede,.description,.p-journal,.authors,.abstract{max-width:52rem}
-.section-lede{margin-bottom:1rem}
-.description{margin:.15rem 0 0;line-height:1.6}
-#software .title,.research-list .title{font-weight:600}
-.pubs li,ol>li{margin-bottom:.6rem}
+/* profile column */
+.profile{padding-top:.5rem}
+.portrait{object-fit:cover;border:7px solid var(--accent);box-shadow:0 2px 10px rgba(0,0,0,.12);width:210px;height:210px}
+.profile-name{font-size:1.6rem;font-weight:500;margin:1.1rem 0 .3rem;letter-spacing:-.01em}
+.profile-role{font-size:1.05rem;font-weight:400;color:var(--muted);margin-bottom:.4rem}
+.profile .social-links{margin-bottom:0}
+.profile .social-links li{margin:.4rem .55rem}
+.social-links>li>a{transition:color .15s}
 
-/* footer: white icons instead of grey */
+/* one grid down the page: every section is label (left) + content (right) */
+#resume{padding-top:2.25rem}
+.resume{padding-top:44px;padding-bottom:0}
+.resume dl{margin-bottom:0}
+.resume>.row+.row{margin-top:12px}
+.resume.block{padding-top:34px}
+#software{margin-bottom:4rem}
+.resume-heading{display:inline-block;line-height:1.25}
+.side-note{margin-top:12px;font-size:.9rem}
+
+/* entries in Publications, Research, Software: same rhythm as resume entries */
+.entries{list-style:none;padding:0;margin:0}
+.entries>li{padding-bottom:24px}
+.entries>li:last-child{padding-bottom:6px}
+.entry-name{font-size:1.2rem;font-weight:700;color:#000;margin-bottom:4px;line-height:1.3}
+.entry-name .entry-links{font-size:1rem;font-weight:400;white-space:nowrap}
+.entry-title{display:block;font-size:1.2rem;font-weight:700;line-height:1.35;margin:-3px 0 6px}
+.authors{margin:0}
+.venue{margin-bottom:4px}
+.entry-links{color:var(--muted)}
+.intro{font-family:inherit;color:var(--muted);margin:-2px 0 20px}
+.abstract{margin:10px 0 0;padding:.75rem 1rem;background:#f6f8f9;border-left:3px solid var(--accent);color:#343a40;line-height:1.65}
+
+/* footer */
 footer>div>ul>li>a{color:rgba(255,255,255,.75)!important}
 footer>div>ul>li>a:hover{color:#fff!important}
 footer .social-links{font-size:26px}
 
+/* tablet: labels must fit the narrow left column */
+@media (min-width:768px) and (max-width:991.98px){
+  .resume-heading{font-size:19px}
+}
+@media (max-width:767.98px){
+  #about .col-md-8{margin-top:1.75rem}
+}
 @media (max-width:575.98px){
-  .strike-through{margin-top:2px}
+  #about{padding-top:5rem}
+  .profile-name{margin-top:.9rem}
+  .navbar-collapse.show{display:block}
   .resume .col-md-3{margin-bottom:16px}
-  .resume-heading{display:inline-block;line-height:1.6}
-  .strike-through span+span{margin:4px 0 0}
+  .side-note{margin:6px 0 0}
+  .strike-through{height:auto;border-top:0;margin:2px 0 6px}
+  .strike-through span,.strike-through span+span{position:static;display:block;padding:0;margin:0}
+  .strike-through span+span{margin-top:4px}
   h4.strike-through{font-size:1.15rem;line-height:1.3}
+  .entry-name,.entry-title{font-size:1.1rem}
 }

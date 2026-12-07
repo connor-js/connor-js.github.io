@@ -15,7 +15,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lora:400,700,400italic,700italic">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
-<link rel="stylesheet" href="style.css?v=202612070323">
+<link rel="stylesheet" href="style.css?v=202612070328">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -60,7 +60,7 @@
             </div>
           </div>
           <div class="col-md-8 col-12">
-            <h1>About</h1>
+            <h1 class="about-heading"><span class="resume-heading">About</span></h1>
             <p class="lead">I'm a computer science researcher at <a href="https://umbc.edu" target="_blank" rel="noopener noreferrer">UMBC</a>, where I earned my B.S. and am now pursuing an M.S. My work sits where machine learning, natural language processing and data science meet, and I care as much about measuring things carefully as about building the model.</p>
             <p class="lead">My research looks at how large language models are changing human writing and how reliably that change can be detected. In practice that means building data pipelines over hundreds of thousands of documents, running long GPU experiments on open-source LLMs, and backing every claim with sound statistics. The first project became a first-author paper at <a href="https://doi.org/10.1145/3770761.3777336" target="_blank" rel="noopener noreferrer">ACM SIGCSE TS 2026</a>, written with Don Engel.</p>
             <p class="lead">I like the engineering side just as much. I've built full-stack web apps, automated a video production pipeline during an internship at Catobyte that tripled its output, and made small apps I use every day. I'm happiest on problems that need both research thinking and solid software.</p>
@@ -136,33 +136,40 @@
   <!-- PUBLICATIONS -->
   <div id="publications" class="justify-content-md-center row">
     <div class="col-sm-12 col-md-10">
-      <h1>Publications</h1>
-      <section>
-        <div><a href="https://orcid.org/0009-0002-8088-4338" target="_blank" rel="noopener noreferrer">ORCID</a></div>
-        <ol class="mt-2">
-          <li>
-            <a class="title" href="https://doi.org/10.1145/3770761.3777336" target="_blank" rel="noopener noreferrer">Measuring Generative AI's Presence in Academic Writing: A Pilot Study on Corpus-Scale Style-Metric Analysis</a>
-            <p class="authors"><span><span class="author-self">Connor Silbiger</span><span>, </span></span><span>Don Engel</span></p>
-            <p class="p-journal"><span class="journal">Proceedings of the 57th ACM Technical Symposium on Computer Science Education V.2 (SIGCSE TS 2026)</span>, <span class="year">2026</span></p>
-            <p>[<span class="abs-btn" role="button" tabindex="0">abstract</span>] [<a href="https://github.com/connor-js/genai-academic-writing-style-metrics/blob/main/published_poster/poster.pdf" target="_blank" rel="noopener noreferrer">poster</a>] [<a href="https://github.com/connor-js/genai-academic-writing-style-metrics" target="_blank" rel="noopener noreferrer">code</a>]</p>
-            <p class="abstract" hidden>AI detectors that look for probabilistic signals, like the likelihood of particular word sequences, can be beaten by repeated paraphrasing and are expensive to run at scale. We propose tracking the distribution of established style metrics instead (Flesch-Kincaid Reading Ease, passive-voice ratio and others). A pilot study of 31,624 public abstracts from 2004 to 2024 finds distinct trends that line up with the arrival of LLMs, which suggests these metrics are a lightweight, explainable way to detect systemic AI use across large bodies of academic writing.</p>
-          </li>
-        </ol>
+      <section class="resume block">
+        <div class="row">
+          <div class="col-md-3 col-12"><span class="resume-heading">Publications</span><div class="side-note"><a href="https://orcid.org/0009-0002-8088-4338" target="_blank" rel="noopener noreferrer">Full list on ORCID</a></div></div>
+          <div class="col-md-9 col-12">
+            <ul class="entries">
+              <li>
+                <a class="entry-title" href="https://doi.org/10.1145/3770761.3777336" target="_blank" rel="noopener noreferrer">Measuring Generative AI's Presence in Academic Writing: A Pilot Study on Corpus-Scale Style-Metric Analysis</a>
+                <div class="authors"><span class="author-self">Connor Silbiger</span>, Don Engel</div>
+                <div class="venue"><span class="journal">Proceedings of the 57th ACM Technical Symposium on Computer Science Education V.2 (SIGCSE TS 2026)</span>, 2026</div>
+                <div class="entry-links">[<span class="abs-btn" role="button" tabindex="0">abstract</span>] [<a href="https://github.com/connor-js/genai-academic-writing-style-metrics/blob/main/published_poster/poster.pdf" target="_blank" rel="noopener noreferrer">poster</a>] [<a href="https://github.com/connor-js/genai-academic-writing-style-metrics" target="_blank" rel="noopener noreferrer">code</a>]</div>
+                <div class="abstract" hidden>AI detectors that look for probabilistic signals, like the likelihood of particular word sequences, can be beaten by repeated paraphrasing and are expensive to run at scale. We propose tracking the distribution of established style metrics instead (Flesch-Kincaid Reading Ease, passive-voice ratio and others). A pilot study of 31,624 public abstracts from 2004 to 2024 finds distinct trends that line up with the arrival of LLMs, which suggests these metrics are a lightweight, explainable way to detect systemic AI use across large bodies of academic writing.</div>
+              </li>
+            </ul>
+          </div>
+        </div>
       </section>
     </div>
   </div>
 
-  <!-- CURRENT RESEARCH -->
+  <!-- RESEARCH -->
   <div id="research" class="justify-content-md-center row">
     <div class="col-sm-12 col-md-10">
-      <h1>Current Research</h1>
-      <section>
-        <p class="section-lede">Ongoing work on detecting AI-generated text accurately and fairly, without wrongly flagging real people. These threads overlap and are still being written up.</p>
-        <ul class="research-list">
-          <li><span class="title">Watermark robustness and fairness</span><p class="description">Testing whether LLM watermarks survive paraphrasing and other rewriting, and whether they treat English learners fairly.</p></li>
-          <li><span class="title">Style measures for human vs. AI writing</span><p class="description">Finding which of 178 style features reliably separate human and AI writing across many kinds of text and current models.</p></li>
-          <li><span class="title">Explainable, lightweight detectors</span><p class="description">Building detectors from interpretable features that generalize to unseen AI models and run on an ordinary laptop.</p></li>
-        </ul>
+      <section class="resume block">
+        <div class="row">
+          <div class="col-md-3 col-12"><span class="resume-heading">Research</span></div>
+          <div class="col-md-9 col-12">
+            <p class="intro">Ongoing work on detecting AI-generated text accurately and fairly, without wrongly flagging real people. These threads overlap and are still being written up.</p>
+            <ul class="entries">
+              <li><div class="entry-name">Watermark robustness and fairness</div><div class="summary">Testing whether LLM watermarks survive paraphrasing and other rewriting, and whether they treat English learners fairly.</div></li>
+              <li><div class="entry-name">Style measures for human vs. AI writing</div><div class="summary">Finding which of 178 style features reliably separate human and AI writing across many kinds of text and current models.</div></li>
+              <li><div class="entry-name">Explainable, lightweight detectors</div><div class="summary">Building detectors from interpretable features that generalize to unseen AI models and run on an ordinary laptop.</div></li>
+            </ul>
+          </div>
+        </div>
       </section>
     </div>
   </div>
@@ -170,17 +177,21 @@
   <!-- SOFTWARE -->
   <div id="software" class="justify-content-md-center row">
     <div class="col-sm-12 col-md-10">
-      <h1>Software</h1>
-      <div class="row">
-        <ul>
-          <li class="list-inline-item"><span class="title">genai-style-metrics</span> [<a href="https://github.com/connor-js/genai-academic-writing-style-metrics" target="_blank" rel="noopener noreferrer">source code</a>]<p class="description">A Python and R pipeline that collects 31,624 abstracts from the Crossref API, computes ten style metrics with spaCy and TextBlob, and tests for change after 2022.</p></li>
-          <li class="list-inline-item"><span class="title">Reddit News Analyzer</span> [<a href="https://github.com/connor-js/Reddit-News-Analyzer" target="_blank" rel="noopener noreferrer">source code</a>]<p class="description">A PyTorch LSTM sentiment classifier trained on about 9,000 Reddit comments labeled with GPT-4o-mini, used to score the comment section of the day's top news post.</p></li>
-          <li class="list-inline-item"><span class="title">Project VISION</span> [<a href="https://github.com/connor-js/project-vision" target="_blank" rel="noopener noreferrer">source code</a>] [<a href="https://youtu.be/EJRQHUe3zcQ" target="_blank" rel="noopener noreferrer">demo</a>]<p class="description">Hands-free computer control built at a hackathon: move your head to move the mouse, wink to click, and speak to type, using MediaPipe face tracking and speech recognition.</p></li>
-          <li class="list-inline-item"><span class="title">Chess Reflex Trainer</span> [<a href="https://github.com/connor-js/chess-reflex-trainer" target="_blank" rel="noopener noreferrer">source code</a>] [<a href="https://connor-js.github.io/chess-reflex-trainer/" target="_blank" rel="noopener noreferrer">live demo</a>]<p class="description">A single-file web app with rated puzzles from the Lichess database, 23 drills, a reflex timer and per-theme progress tracking.</p></li>
-          <li class="list-inline-item"><span class="title">HSK 3 Study</span> [<a href="https://github.com/connor-js/hsk3-study" target="_blank" rel="noopener noreferrer">source code</a>] [<a href="https://connor-js.github.io/hsk3-study/" target="_blank" rel="noopener noreferrer">live demo</a>]<p class="description">A browser-based Mandarin course up to HSK 3, with daily lessons, sentence building, audio and spaced review.</p></li>
-          <li class="list-inline-item"><span class="title">Obsidian Life System</span> [<a href="https://github.com/connor-js/obsidian-life-system" target="_blank" rel="noopener noreferrer">source code</a>]<p class="description">An Obsidian vault template that connects long-term goals to quarterly, weekly and daily plans, with JavaScript automation and a live Dataview dashboard.</p></li>
-        </ul>
-      </div>
+      <section class="resume block">
+        <div class="row">
+          <div class="col-md-3 col-12"><span class="resume-heading">Software</span></div>
+          <div class="col-md-9 col-12">
+            <ul class="entries">
+              <li><div class="entry-name">genai-style-metrics <span class="entry-links">[<a href="https://github.com/connor-js/genai-academic-writing-style-metrics" target="_blank" rel="noopener noreferrer">source code</a>]</span></div><div class="summary">A Python and R pipeline that collects 31,624 abstracts from the Crossref API, computes ten style metrics with spaCy and TextBlob, and tests for change after 2022.</div></li>
+              <li><div class="entry-name">Reddit News Analyzer <span class="entry-links">[<a href="https://github.com/connor-js/Reddit-News-Analyzer" target="_blank" rel="noopener noreferrer">source code</a>]</span></div><div class="summary">A PyTorch LSTM sentiment classifier trained on about 9,000 Reddit comments labeled with GPT-4o-mini, used to score the comment section of the day's top news post.</div></li>
+              <li><div class="entry-name">Project VISION <span class="entry-links">[<a href="https://github.com/connor-js/project-vision" target="_blank" rel="noopener noreferrer">source code</a>] [<a href="https://youtu.be/EJRQHUe3zcQ" target="_blank" rel="noopener noreferrer">demo</a>]</span></div><div class="summary">Hands-free computer control built at a hackathon: move your head to move the mouse, wink to click, and speak to type, using MediaPipe face tracking and speech recognition.</div></li>
+              <li><div class="entry-name">Chess Reflex Trainer <span class="entry-links">[<a href="https://github.com/connor-js/chess-reflex-trainer" target="_blank" rel="noopener noreferrer">source code</a>] [<a href="https://connor-js.github.io/chess-reflex-trainer/" target="_blank" rel="noopener noreferrer">live demo</a>]</span></div><div class="summary">A single-file web app with rated puzzles from the Lichess database, 23 drills, a reflex timer and per-theme progress tracking.</div></li>
+              <li><div class="entry-name">HSK 3 Study <span class="entry-links">[<a href="https://github.com/connor-js/hsk3-study" target="_blank" rel="noopener noreferrer">source code</a>] [<a href="https://connor-js.github.io/hsk3-study/" target="_blank" rel="noopener noreferrer">live demo</a>]</span></div><div class="summary">A browser-based Mandarin course up to HSK 3, with daily lessons, sentence building, audio and spaced review.</div></li>
+              <li><div class="entry-name">Obsidian Life System <span class="entry-links">[<a href="https://github.com/connor-js/obsidian-life-system" target="_blank" rel="noopener noreferrer">source code</a>]</span></div><div class="summary">An Obsidian vault template that connects long-term goals to quarterly, weekly and daily plans, with JavaScript automation and a live Dataview dashboard.</div></li>
+            </ul>
+          </div>
+        </div>
+      </section>
     </div>
   </div>
 </div>
@@ -196,6 +207,6 @@
   </div>
 </footer>
 
-<script src="main.js?v=202612070259"></script>
+<script src="main.js?v=202612070328"></script>
 </body>
 </html>
