@@ -51,7 +51,7 @@ span.title{color:#212529}
 
 /* profile column: photo lifted off the grey, clear name > role hierarchy */
 .profile{padding-top:.5rem}
-.portrait{border:5px solid #0089a7;box-shadow:0 2px 10px rgba(0,0,0,.12);width:210px;height:210px}
+.portrait{border:7px solid #0089a7;box-shadow:0 2px 10px rgba(0,0,0,.12);width:210px;height:210px}
 .profile-name{font-size:1.6rem;font-weight:500;margin:1.1rem 0 .3rem;letter-spacing:-.01em}
 .profile-role{font-size:1.05rem;font-weight:400;color:#6c757d;margin-bottom:.4rem}
 .profile .social-links{margin-bottom:0}
